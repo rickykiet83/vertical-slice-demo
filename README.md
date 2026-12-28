@@ -39,7 +39,7 @@ To target .NET 8 or .NET 9 instead of .NET 10, see the notes in `Directory.Build
 
 I'm open to hearing your feedback about the template and what you'd like to see in future iterations.
 
-If you're ready to learn more, check out [**Pragmatic Clean Architecture**](https://www.milanjovanovic.tech/pragmatic-clean-architecture?utm_source=ca-template):
+If you're ready to learn more
 
 - Domain-Driven Design
 - Role-based authorization
